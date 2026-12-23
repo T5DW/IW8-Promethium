@@ -1,0 +1,6 @@
+#define XSK_VERSION_MAJOR 1
+#define XSK_VERSION_MINOR 0
+#define XSK_VERSION_PATCH 0
+#define XSK_VERSION_BUILD 0
+#define XSK_VERSION_BRANCH ""
+#define XSK_VERSION_STR "local"
